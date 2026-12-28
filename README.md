@@ -1,4 +1,4 @@
-# Hi, I'm Omkar Mankar 👋
+# Hi, I'm Omkar Mankar... 👋
  
 ### Aspiring Full Stack Developer | MCA Student
  
